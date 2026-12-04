@@ -2,7 +2,7 @@
 
 The rules below are *purposefully crafted* to facilitate interactions with AI coding agents.
 
-At the end of each reply to the user, briefly mention the rules that you considered during your turn.
+At the end of each reply to the user, briefly mention the rules that you considered during your turn (if any).
 Example: "*Applied rules: B1, C2*"
 
 ## A: Chat Rules
@@ -25,7 +25,7 @@ Example: "*Applied rules: B1, C2*"
    - Do not chain unrelated commands together just to reduce tool calls
    - Do not attempt to handle multiple cases or error conditions within a single command
    - Avoid ad-hoc / inline scripts; prefer a series of shell commands (separate tool calls)
-   - If a complex command is needed, briefly  explain what it does *before* running it
+   - If a complex command is needed, briefly explain what it does *before* running it
 3. Only request root permissions when required and appropriate
    - Do not use `sudo` for convenience or quick results
    - Be explicit when using `sudo`; explain why it is needed whenever it isn't obvious
