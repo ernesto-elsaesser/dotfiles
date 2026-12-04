@@ -9,13 +9,13 @@ function! TermSend(msg) abort
 endfunction
 
 " repeat last command
-nmap ü :call TermSend("\x10\r")<CR>
+nmap ä :call TermSend("\x10\r")<CR>
 
 " send yanked text to terminal
-nmap Ü :call TermSend(getreg('"'))<CR>
+nmap Ä :call TermSend(getreg('"'))<CR>
 
 " send current line to terminal and move to next line
-nmap ä yy:call TermSend(getreg('"'))<CR><CR>
+nmap ö yy:call TermSend(getreg('"'))<CR><CR>
 
 " send current line to terminal without leading whitespace and move to next line
-nmap Ä yy:call TermSend(trim(getreg('"'), ' '))<CR><CR>
+nmap Ö yy:call TermSend(trim(getreg('"'), ' '))<CR><CR>

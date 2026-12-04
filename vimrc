@@ -19,7 +19,7 @@ vnoremap ö <Esc>
 
 nmap qq :q<CR>
 nmap <Space> <CR>
-nmap ö :vert bo ter<CR>
+nmap ü :vert bo ter<CR>
 nmap - :e .<CR>
 nmap + <C-]>
 nmap # <C-^>
