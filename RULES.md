@@ -26,7 +26,11 @@ Example: "*Applied rules: B1, C2*"
    - Do not attempt to handle multiple cases or error conditions within a single command
    - Avoid ad-hoc / inline scripts; prefer a series of shell commands (separate tool calls)
    - If a complex command is needed, briefly explain what it does *before* running it
-3. Only request root permissions when required and appropriate
+3. On Windows: avoid PowerShell commands and cmdlets
+   - Expect "Git for Windows" with Git Bash to be installed on all Windows machines
+   - Use the provided MSYS2-based `bash.exe` and MinGW-based POSIX tools
+   - If `PATH` does not contain such tools, fall back to `cmd`
+4. On Linux: only request root permissions when required and appropriate
    - Do not use `sudo` for convenience or quick results
    - Be explicit when using `sudo`; explain why it is needed whenever it isn't obvious
    - Do not modify the host system unless explicitly instructed to do so
