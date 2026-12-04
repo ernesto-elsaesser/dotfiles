@@ -20,6 +20,9 @@ nmap <Leader><Leader> :cc<CR>
 nmap <Leader>j :cn<CR>
 nmap <Leader>k :cp<CR>
 
+" disable comment continuation
+nmap <Leader>l :setl fo-=ro
+
 " git
 nmap <Leader>e :!clear && git add %<CR>
 nmap <Leader>r :!clear && git rm --cached %<CR>
