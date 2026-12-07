@@ -13,7 +13,7 @@ nmap <Leader>i :let &l:cc=(empty(&l:cc) ? '80' : '')<CR>
 nmap <Leader>z :split new<CR>:setl bt=nofile bh=wipe<CR>
 
 " disable comment continuation
-nmap <Leader>o :setl fo-=ro
+nmap <Leader>o :setl fo-=ro<CR>
 
 " git
 nmap <Leader>e :!clear && git add %<CR>

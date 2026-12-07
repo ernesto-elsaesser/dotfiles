@@ -7,6 +7,12 @@ alias ll='ls -lhF --color=auto'
 alias la='ls -lhAF --color=auto'
 alias sl='sudo ls -lhAF --color=auto'
 
+# --- tmux ---
+alias te='loginctl enable-linger'
+alias tn='systemd-run --user --service-type=forking --unit=tmux tmux new -d -s main'
+alias ts='systemctl --user status tmux'
+alias ta='tmux attach'
+
 # --- vim ---
 VIMRC=$(readlink -f "${BASH_SOURCE[0]/bashrc/vimrc}")
 alias v="vim -u $VIMRC"
