@@ -16,26 +16,36 @@ Clone the repository into the `HOME` folder and run:
 echo "source $HOME/dotfiles/bashrc" >> $HOME/.bashrc
 ```
 
-## Coding Agent
+## Coding Agents
 
-Install e.g. Antigravity CLI:
+Use `\ + Enter` or `Ctrl + J` for line breaks.
+
+Scrolling usually works with mouse or `PageUp` / `PageDown`. In vim `Ctrl+W N`
+should work.
+
+### Antigravity
 
 ```bash
 curl -fsSL https://antigravity.google/cli/install.sh | bash
+ln -s $HOME/dotfiles/RULES.md $HOME/.gemini/GEMINI.md
 ```
 
-Link `RULES.md`:
+- Line breaks: `\ + Enter`
+- Scrollback buffer works as expected (Ctrl+W N)
+
+### Copilot
 
 ```bash
-ln -s $HOME/dotfiles/RULES.md $HOME/.gemini/GEMINI.md
+curl -fsSL https://gh.io/copilot-install | bash
 ln -s $HOME/dotfiles/RULES.md $HOME/.copilot/copilot-instructions.md
-ln -s $HOME/dotfiles/RULES.md $HOME/.claude/CLAUDE.md
-ln -s $HOME/dotfiles/RULES.md $HOME/.pi/agent/AGENTS.md
 ```
 
-Type `\` + `Enter` for line breaks.
+### Pi
 
-In Anitgravity, the scrollback buffer works as expected (Ctrl+W N).
+```bash
+curl -fsSL https://pi.dev/install.sh | sh
+ln -s $HOME/dotfiles/RULES.md $HOME/.pi/agent/AGENTS.md
+```
 
 ## Key Mapping
 
