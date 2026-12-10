@@ -3,10 +3,9 @@
 - [RULES.md](RULES.md) contains general instructions for coding agents
 - [bashrc](bashrc) should be sourced from `~/.bashrc`
 - [vimrc](vimrc) is loaded via the `vim` aliases in bashrc
-- [leader.vim](leader.vim) with additional leader mappings is sourced by `vimrc`
 - [keymap/](keymap/) contains scripts to remap keyboard and mouse buttons
 
-The vim config contain mappings for German umlaut keys, and thus works best with German keyboards.
+The vim config contains mappings for German umlaut keys, and thus works best with German keyboards.
 
 ## Bash Hook
 

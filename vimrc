@@ -8,14 +8,14 @@ set autoindent
 set pastetoggle=<C-y>
 set laststatus=2
 set statusline=%f%(\ %m%r%)\ -\ line\ %l\ of\ %L%=%c%V
-set mouse=
 
 highlight Comment ctermfg=darkgray
 highlight MatchParen cterm=underline ctermbg=NONE
 
-inoremap ö <Esc>
-inoremap § ö
-vnoremap ö <Esc>
+let g:mapleader = ","
+let g:netrw_keepdir = 0
+let g:netrw_dirhistmax = 0
+let g:netrw_sort_sequence = '\/$,*'
 
 nnoremap qq :q<CR>
 nnoremap <Space> <CR>
@@ -25,18 +25,38 @@ nnoremap - :e .<CR>
 nnoremap + <C-]>
 nnoremap # <C-^>
 
+" exit insert mode
+inoremap ö <Esc>
+inoremap § ö
+vnoremap ö <Esc>
+
+" terminal
 nnoremap ü :vert bo ter<CR>
 nnoremap ä <C-w>l<C-p><CR><C-w>h
 nnoremap Ä <C-w>l<C-w>""<CR><C-w>h
 nnoremap ö yy<C-w>l<C-w>""<C-w>h<CR>
 nnoremap Ö y$<C-w>l<C-w>""<CR><C-w>h<CR>
 
-nnoremap <C-h> :cc<CR>
-nnoremap <C-j> :cn<CR>
-nnoremap <C-k> :cp<CR>
+" git
+nmap <Leader>e :!clear && git add %<CR>
+nmap <Leader>r :!clear && git rm --cached %<CR>
+nmap <Leader>a :!clear && git add --all --verbose<CR>
+nmap <Leader>s :!clear && git status<CR>
+nmap <Leader>d :!clear && git diff<CR>
+nmap <Leader>f :!clear && git diff --staged<CR>
+nmap <Leader>g :!clear && git pull --ff-only<CR>
+nmap <Leader>y :!clear && git push<CR>
+nmap <Leader>x :!clear && git commit -a -m ''<Left>
+nmap <Leader>c :!clear && git commit -m ''<Left>
 
-let g:netrw_keepdir = 0
-let g:netrw_dirhistmax = 0
-let g:netrw_sort_sequence = '\/$,*'
+" misc
+nmap <Leader>w :setl wrap!<CR>
+nmap <Leader>i :let &l:cc=(empty(&l:cc) ? '80' : '')<CR>
+nmap <Leader>p :ter env MANPAGER=cat python -m pydoc 
+nmap <Leader><Leader> :cc<CR>
+nmap <Leader>j :cn<CR>
+nmap <Leader>k :cp<CR>
+nmap <Leader>l :setl list!<CR>
+nmap <Leader>v :vim // *<Left><Left><Left>
+nmap <Leader>n :sp new<CR>
 
-silent! source ~/dotfiles/leader.vim
