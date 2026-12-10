@@ -15,6 +15,9 @@ nmap <Leader>z :split new<CR>:setl bt=nofile bh=wipe<CR>
 " disable comment continuation
 nmap <Leader>o :setl fo-=ro<CR>
 
+" show pydoc
+nmap <Leader>p :ter env MANPAGER=cat python -m pydoc 
+
 " git
 nmap <Leader>e :!clear && git add %<CR>
 nmap <Leader>r :!clear && git rm --cached %<CR>
