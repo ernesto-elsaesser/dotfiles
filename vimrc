@@ -59,4 +59,5 @@ nmap <Leader>k :cp<CR>
 nmap <Leader>l :setl list!<CR>
 nmap <Leader>v :vim // *<Left><Left><Left>
 nmap <Leader>n :sp new<CR>
+nmap <Leader>m :set term=xterm-256color<CR>
 
