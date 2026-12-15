@@ -8,6 +8,7 @@ set autoindent
 set pastetoggle=<C-y>
 set laststatus=2
 set statusline=%f%(\ %m%r%)\ -\ line\ %l\ of\ %L%=%c%V
+set mouse=
 
 highlight Comment ctermfg=darkgray
 highlight MatchParen cterm=underline ctermbg=NONE
@@ -18,7 +19,6 @@ let g:netrw_dirhistmax = 0
 let g:netrw_sort_sequence = '\/$,*'
 
 nnoremap qq :q<CR>
-nnoremap <Space> <CR>
 nnoremap <Tab> gt
 nnoremap <S-Tab> gT
 nnoremap - :e .<CR>
@@ -36,6 +36,9 @@ nnoremap ä <C-w>l<C-p><CR><C-w>h
 nnoremap Ä <C-w>l<C-w>""<CR><C-w>h
 nnoremap ö yy<C-w>l<C-w>""<C-w>h<CR>
 nnoremap Ö y$<C-w>l<C-w>""<CR><C-w>h<CR>
+
+" netrw
+nmap <Space> <CR>
 
 " git
 nmap <Leader>e :!clear && git add %<CR>
