@@ -32,10 +32,10 @@ vnoremap ö <Esc>
 
 " terminal
 nnoremap ü :vert bo ter<CR>
-nnoremap ä <C-w>l<C-p><CR><C-w>h
-nnoremap Ä <C-w>l<C-w>""<CR><C-w>h
-nnoremap ö yy<C-w>l<C-w>""<C-w>h<CR>
-nnoremap Ö y$<C-w>l<C-w>""<CR><C-w>h<CR>
+nnoremap ä <C-w>w<C-p><CR><C-w>W
+nnoremap Ä <C-w>w<C-w>""<CR><C-w>W
+nnoremap ö yy<C-w>w<C-w>""<C-w>W<CR>
+nnoremap Ö y$<C-w>w<C-w>""<CR><C-w>W<CR>
 
 " netrw
 nmap <Space> <CR>
@@ -45,8 +45,8 @@ nmap <Leader>e :!clear && git add %<CR>
 nmap <Leader>r :!clear && git rm --cached %<CR>
 nmap <Leader>a :!clear && git add --all --verbose<CR>
 nmap <Leader>s :!clear && git status<CR>
-nmap <Leader>d :!clear && git diff<CR>
-nmap <Leader>f :!clear && git diff --staged<CR>
+nmap <Leader>d :!clear && git diff --staged<CR>
+nmap <Leader>f :!clear && git diff<CR>
 nmap <Leader>g :!clear && git pull --ff-only<CR>
 nmap <Leader>y :!clear && git push<CR>
 nmap <Leader>x :!clear && git commit -a -m ''<Left>
