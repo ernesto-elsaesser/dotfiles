@@ -25,10 +25,11 @@ nnoremap - :e .<CR>
 nnoremap + <C-]>
 nnoremap # <C-^>
 
-" exit insert mode
+" insert mode
 inoremap ö <Esc>
 inoremap § ö
 vnoremap ö <Esc>
+inoremap <Tab> <C-p>
 
 " terminal
 nnoremap ü :vert bo ter<CR>
