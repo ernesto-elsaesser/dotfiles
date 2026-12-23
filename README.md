@@ -92,6 +92,10 @@ Convert "dead" accent keys (waiting for second keystroke) to directly output the
 Copy [German - Standard Alive.bundle](<keymap/German - Standard Alive.bundle>) to `~/Library/Keyboard Layouts`
 and select via "Settings > Keyboard > Text Input > Input Sources > Edit ...".
 
+- "German" is a legacy layout kept for backwards compatibility. Different `Option` shortcuts for special chars (@, €, |, ~, etc.)
+- "German - Standard" is the official, modern, DIN-compliant layout. Matches physical keyboard keys.
+- "German - Standard Alive" is a copy of "German - Standard" with accents as direct keys (not dead)
+
 #### Windows
 
 [mappings.ahk](keymap/mappings.ahk) is an AutoHotkey script that contains the mappings.
