@@ -40,7 +40,6 @@ nnoremap Ö y$<C-w>w<C-w>""<CR><C-w>W<CR>
 
 " netrw
 nmap <Space> <CR>
-nmap X yy:!rm -r <C-r>"<BS>
 
 " git
 nmap <Leader>e :!clear && git add %<CR>
