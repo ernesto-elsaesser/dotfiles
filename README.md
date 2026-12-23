@@ -7,13 +7,22 @@
 
 The vim config contains mappings for German umlaut keys, and thus works best with German keyboards.
 
-## Bash Hook
+## Terminal Setup
 
 Clone the repository into the `HOME` folder and run:
 
 ```bash
 echo "source $HOME/dotfiles/bashrc" >> $HOME/.bashrc
 ```
+
+On Windows, install Git for Windows and add Windows Terminal profile:
+
+```
+"C:\Program Files\Git\bin\bash.exe" -i -l
+```
+
+If not started as login shell, the default profile isn't loaded,
+resulting in missing locale and other issues.
 
 ## Coding Agents
 
@@ -28,9 +37,6 @@ should work.
 curl -fsSL https://antigravity.google/cli/install.sh | bash
 ln -s $HOME/dotfiles/RULES.md $HOME/.gemini/GEMINI.md
 ```
-
-- Line breaks: `\ + Enter`
-- Scrollback buffer works as expected (Ctrl+W N)
 
 ### Copilot
 
