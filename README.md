@@ -56,7 +56,7 @@ ln -s $HOME/dotfiles/RULES.md $HOME/.pi/agent/AGENTS.md
 
 ### Caps Lock As Ctrl
 
-Map the CapsLock key to Control in different operating systems.
+Remap the CapsLock key to Control.
 
 #### Mac
 
