@@ -67,31 +67,14 @@ Configure via "Settings > Keyboard > Keyboard Shortcuts ... > Modifier Keys".
 Install [caps-to-ctrl.reg](keymap/caps-to-ctrl.reg) to remap scancodes via Registry.
 A full restart is required for the mapping to take effect.
 
-#### Linux
+### No Dead Keys
 
-In KDE Plasma, enable "Caps Lock as Ctrl" under Settings > Keyboard > Key Bindings > Configure keyboard options.
-
-Otherwise copy [caps-to-ctrl.conf](keymap/caps-to-ctrl.conf) into `/etc/X11/xorg.conf.d/`:
-
-```bash
-sudo cp keymap/caps-to-ctrl.conf /etc/X11/xorg.conf.d/99-caps-to-ctrl.conf
-```
-
-When working in the console (TTY), load [caps-to-ctrl.map](keymap/caps-to-ctrl.map)
-via `loadkeys` to patch the current keymap:
-
-```bash
-loadkeys keymap/caps-to-ctrl.map
-```
-
-### Dead Keys
-
-Convert "dead" accent keys (waiting for second keystroke) to directly output the accent itself.
+Remap "dead" accent keys (waiting for second keystroke) to directly output the accent itself.
 
 #### Mac
 
-Copy [German - Standard Alive.bundle](<keymap/German - Standard Alive.bundle>) to `~/Library/Keyboard Layouts`
-and select via "Settings > Keyboard > Text Input > Input Sources > Edit ...".
+Copy [German - Standard Alive.bundle](<keymap/German - Standard Alive.bundle>)
+to `~/Library/Keyboard Layouts` and select via "Settings > Keyboard > Text Input > Input Sources > Edit ...".
 
 - "German" is a legacy layout kept for backwards compatibility. Different `Option` shortcuts for special chars (@, €, |, ~, etc.)
 - "German - Standard" is the official, modern, DIN-compliant layout. Matches physical keyboard keys.
@@ -99,9 +82,12 @@ and select via "Settings > Keyboard > Text Input > Input Sources > Edit ...".
 
 #### Windows
 
-[mappings.ahk](keymap/mappings.ahk) is an AutoHotkey script that contains the mappings.
+Download and extract [Deutsch-ohne-Tottasten](https://github.com/RAnders00/Deutsch-ohne-Tottasten/releases/tag/v1.1).
+Use `python3 -m zipfile -e Deutsch-ohne-Tottasten-1.1.zip extracted` of Windows
+Explorer fails to extract the archive.
 
-It also re-maps the mouse side buttons:
+Alternatively, [mappings.ahk](keymap/mappings.ahk) is an AutoHotkey script that
+with mappings for ´ and \`. It also re-maps the mouse side buttons:
 
 - Side Button 1 (Mouse 4): Enter
 - Side Button 2 (Mouse 5): Backspace

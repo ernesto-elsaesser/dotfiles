@@ -1,3 +1,0 @@
-evdev:input:*
- KEYBOARD_KEY_90004=enter
- KEYBOARD_KEY_90005=backspace
