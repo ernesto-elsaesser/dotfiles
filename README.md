@@ -65,6 +65,7 @@ Configure via "Settings > Keyboard > Keyboard Shortcuts ... > Modifier Keys".
 #### Windows
 
 Install [caps-to-ctrl.reg](keymap/caps-to-ctrl.reg) to remap scancodes via Registry.
+A full restart is required for the mapping to take effect.
 
 #### Linux
 
