@@ -29,7 +29,6 @@ nnoremap # <C-^>
 inoremap ö <Esc>
 inoremap § ö
 vnoremap ö <Esc>
-inoremap <Tab> <C-p>
 
 " terminal
 nnoremap ü :vert bo ter<CR>
